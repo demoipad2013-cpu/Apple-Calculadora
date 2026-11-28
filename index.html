@@ -321,7 +321,6 @@ textarea.inp{min-height:150px;font-size:13px;font-family:ui-monospace,Menlo,mono
 .cv b{color:var(--ink)}
 @media (max-width:900px){.cov2{grid-template-columns:minmax(0,1fr)}}
 .pie{display:flex;flex-direction:column;gap:4px;margin-top:8px}
-.gcbox{display:flex;flex-direction:column;gap:6px;margin-top:10px;border:1px solid var(--line);border-radius:14px;padding:10px 12px}.gcbox .pie-in input{color:var(--ge)}.gcbox .hint.warn{color:var(--warn)}
 .pie-in{display:flex;align-items:baseline;gap:4px;border-bottom:1px solid var(--line);padding-bottom:2px}
 .pie-in:focus-within{border-color:var(--blue)}
 .pie-in b{font-size:20px;font-weight:600;color:var(--ink-3)}
@@ -762,12 +761,12 @@ svg.ph2{display:block;max-width:100%;height:auto;transition:all .35s}
       <div class="apbox" id="apBox" hidden><label class="sw evtsw" for="inAP"><span>Precio automático falabella.com<small id="apInfo"></small></span><input type="checkbox" id="inAP"></label><div class="segc aptype" id="apType" hidden></div><div class="chips capchips" id="apCaps" hidden></div></div></div>
     <div class="fld f-n"><div class="nq"><span class="lab"><label for="inN">Cuotas</label></span><output id="outN" for="inN">12</output></div>
       <input type="range" id="inN" min="1" max="48" step="1" value="12"><div class="chips" id="qn"></div>
-      <div class="gcbox"><label class="lab" for="inGc">Gift card o pie</label><div class="pie-in"><b>$</b><input id="inGc" inputmode="numeric" autocomplete="off" placeholder="0" aria-describedby="gcH"></div><small class="hint" id="gcH">Se descuenta del precio elegido (oferta, CMR o normal) antes de calcular las cuotas.</small></div></div>
+      </div>
     <div class="fld f-cov"><span class="lab">Cobertura de la protección</span>
       <div class="segc" role="group" aria-label="Meses de cobertura"><button type="button" data-m="12" aria-pressed="true">1 año · 12 m</button><button type="button" data-m="24" aria-pressed="false">2 años · 24 m</button></div>
       <label class="sw" for="inSI"><span>Sin interés</span><input type="checkbox" id="inSI"></label>
       <label class="sw evtsw" for="inEvt" id="evtRow" hidden><span>Evento garantía <b id="evtLab">−30 %</b><small>Descuento de falabella.com en garantía de 1 año</small></span><input type="checkbox" id="inEvt"></label>
-      <label class="sw evtsw" for="inGe2" id="ge2Row" hidden><span>Garantía 2 años <b>−20 %</b><small>iPhone · descuento en la garantía extendida de 2 años</small></span><input type="checkbox" id="inGe2"></label>
+      <label class="sw evtsw" for="inGe2" id="ge2Row" hidden><span>Garantía 2 años <b>−20 %</b><small>iPhone y Mac · 20 % exacto sobre el valor normal de 2 años</small></span><input type="checkbox" id="inGe2"></label>
       <label class="sw evtsw" for="inPlan" id="planRow" hidden><span>Cotizar con plan <b>Claro · Entel · WOM</b><small>Cuota inicial, cargo fijo y Seguro Connect sobre el 70 % del precio oferta</small><small id="planCI" class="planci"></small></span><input type="checkbox" id="inPlan"></label></div>
     <div class="plb" id="plBox" hidden>
       <div class="plb-h"><span class="lab">Planes Falabella Connect</span><small id="plInfo"></small></div>
@@ -1126,7 +1125,7 @@ let CFG=def();
 try{const s=JSON.parse(localStorage.getItem(LS+'_cfg')||'null');if(s&&s.p1){CFG={...def(),...s};if(!CFG.gePct||s.cfgV!==3){CFG.gePct=def().gePct;CFG.cfgV=3}}}catch(e){}
 let PRICES={};try{PRICES=JSON.parse(localStorage.getItem(LS+'_prices')||'{}')}catch(e){}
 const EXAMPLE={iphone:1299990,mac:1299990,ipad:699990,watch:449990,airpods:249990};
-const S={grp:'tel',autoP:true,ptype:'int',plan:false,ge2:true,gc:0,evt:false,pie:0,pie2:false,cat:'iphone',mi:0,price:0,example:true,n:12,cov:12,si:false,part:0,geMan:{}};
+const S={grp:'tel',autoP:true,ptype:'int',plan:false,ge2:true,evt:false,pie:0,pie2:false,cat:'iphone',mi:0,price:0,example:true,n:12,cov:12,si:false,part:0,geMan:{}};
 
 /* ================== CÁLCULO DE CUOTAS (Price Ticket Apple · tabla falabella.com) ================== */
 const TERMS=[2,3,6,10,12,24];
@@ -1157,12 +1156,12 @@ function renderCats(){
   $('brands').innerHTML=grp().brands.map(b=>`<button class="bchip" type="button" data-brand="${esc(b)}" aria-pressed="${b===cat().brand}">${esc(b)}</button>`).join('');
   $('models').innerHTML=cat().models.map((m,i)=>`<button class="mchip" type="button" data-mi="${i}" aria-pressed="${i===S.mi}">${esc(m.name)}</button>`).join('');
 }
-function loadPrice(){S.price=0;S.pie=0;S.gc=0;{const g=$('inGc');if(g)g.value='';if(typeof gcSet==='function')gcSet(0)}S.example=false;$('inPrice').value='';const p=$('inPie');if(p)p.value='';if(S.autoP)applyAuto(null);pieHint()}
+function loadPrice(){S.price=0;S.pie=0;S.example=false;$('inPrice').value='';const p=$('inPie');if(p)p.value='';if(S.autoP)applyAuto(null);pieHint()}
 function renderSide(){
   const c=cat(),m=model();$('mTitle').textContent=m.name;
   $('outN').textContent=S.pie2?'Pie + 2':(S.n===1?'Contado':S.n);$('inN').value=S.n;
   $('qn').innerHTML=[1,3,6,12,18,24,36,48].map(n=>`<button class="chip" type="button" data-n="${n}" aria-pressed="${!S.pie2&&n===S.n}">${n===1?'Contado':n}</button>`).join('')+`<button class="chip p2" type="button" data-n="p2" aria-pressed="${S.pie2}">Pie + 2 cuotas</button>`;
-  renderAP();$('inSI').closest('label').hidden=S.pie2;$('ge2Row').hidden=S.grp!=='tel';$('inGe2').checked=!!S.ge2;$('planRow').hidden=!(S.grp==='tel'&&PLAN_BRANDS.includes(c.brand));$('inPlan').checked=!!S.plan;$('planCI').innerHTML=planOn()&&S.price?ciBox():'';document.querySelector('label[for=inPrice]').textContent=planOn()?'Precio oferta del equipo':'Precio';$('evtRow').hidden=!EVT_CATS.includes(S.cat);$('inEvt').checked=S.evt;$('evtLab').textContent='−'+evtPct()+' %';
+  renderAP();$('inSI').closest('label').hidden=S.pie2;$('ge2Row').hidden=!(S.grp==='tel'||S.cat==='mac');$('inGe2').checked=!!S.ge2;$('planRow').hidden=!(S.grp==='tel'&&PLAN_BRANDS.includes(c.brand));$('inPlan').checked=!!S.plan;$('planCI').innerHTML=planOn()&&S.price?ciBox():'';document.querySelector('label[for=inPrice]').textContent=planOn()?'Precio oferta del equipo':'Precio';$('evtRow').hidden=!EVT_CATS.includes(S.cat);$('inEvt').checked=S.evt;$('evtLab').textContent='−'+evtPct()+' %';
   document.querySelectorAll('.segc button[data-m]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.m===S.cov)));
   $('inSI').checked=S.si;$('eg').hidden=!S.example;
   const av=avail();
@@ -1195,13 +1194,15 @@ const GE_REF={
           m24:[['AirPods 5',149990,39990],['AirPods 5 con estuche inalámbrico',169990,54990],['AirPods Pro',229990,76990],['AirPods Max 2',589990,134990]]}};
 /* Apple Watch: tramos "GAR WEARABLES" de falabella.com [desde, hasta, 1 año, 2 años] */
 const GE_WEAR=[[200001,300000,39990,52990],[400001,500000,59990,86990],[500001,600000,69990,102990],[800001,900000,99990,139990],[900001,1000000,104990,149990]];
-function geRef(cv,P){const K=cat().geKey||S.cat;if(K==='watch'){const t=GE_WEAR.find(r=>P>=r[0]&&P<=r[1]);if(t)return {d:0,name:'tramo Falabella '+Math.round(t[0]/1000)+'–'+Math.round(t[1]/1000)+' mil',p:P,v:cv===12?t[2]:t[3]};}
+/* Mac: tramos de garantía extendida de falabella.com (28/11/2026) [hasta, 1 año, 2 años normal]; se aplica al precio elegido (oferta, CMR o normal) */
+const GE_MAC=[[999999,144990,209990],[1499999,174990,291990],[1999999,216990,360990],[2499999,262490,369990],[1e12,359990,439990]];
+function geRef(cv,P){const K=cat().geKey||S.cat;if(K==='mac'){const t=GE_MAC.find(r=>P<=r[0]),i=GE_MAC.indexOf(t),lo=i?GE_MAC[i-1][0]+1:0;return {d:0,name:'tramo Mac'+(lo?' desde '+clp(lo):'')+(t[0]<1e12?' hasta '+clp(t[0]):''),p:P,v:cv===12?t[1]:t[2]}}if(K==='watch'){const t=GE_WEAR.find(r=>P>=r[0]&&P<=r[1]);if(t)return {d:0,name:'tramo Falabella '+Math.round(t[0]/1000)+'–'+Math.round(t[1]/1000)+' mil',p:P,v:cv===12?t[2]:t[3]};}
  const l=((GE_REF[K]||{})['m'+cv])||[];let b=null;l.forEach(r=>{const d=Math.abs(r[1]-P)/P;if(d<=0.2&&(!b||d<b.d))b={d,name:r[0],p:r[1],v:r[2]}});return b}
 const EVT_CATS=['ipad','mac'];const evtPct=()=>Number(CFG.evtPct)||30;const evtOn=()=>S.evt&&EVT_CATS.includes(S.cat);
-const ge2On=()=>S.ge2&&S.grp==='tel'&&!planOn();
-function geVal(cv){const b=geBase(cv);if(ge2On()&&cv===24&&b.v){const v=Math.max(990,Math.round(b.v*0.8/1000)*1000-10);return {...b,v,orig:b.v,ge2:true}}if(evtOn()&&b.v&&cv===12){const d=evtPct();return {...b,v:Math.round(b.v*(1-d/100)),orig:b.v,evt:d}}return b}
+const ge2On=()=>S.ge2&&(S.grp==='tel'||S.cat==='mac')&&!planOn();
+function geVal(cv){const b=geBase(cv);if(ge2On()&&cv===24&&b.v){const v=Math.round(b.v*0.8);return {...b,v,orig:b.v,ge2:true}}if(evtOn()&&b.v&&cv===12){const d=evtPct();return {...b,v:Math.round(b.v*(1-d/100)),orig:b.v,evt:d}}return b}
 const TEL_GE=[[209999,24990],[349999,34990],[419999,42990],[519999,54990],[599999,59990],[699999,69990],[999999,84990],[1299999,109990],[1499999,129990],[1999999,164990],[1e12,199990]];
-const GE_MODEL={'Apple Watch SE 40mm':{m12:39990,m24:52990},'Apple Watch SE 44mm':{m12:49990,m24:78990},'Apple Watch S11 42mm':{m12:59990,m24:86990},'Apple Watch S11 46mm':{m12:69990,m24:102990},'Apple Watch S12 42mm':{m12:59990,m24:86990},'Apple Watch S12 46mm':{m12:69990,m24:102990},'Apple Watch Ultra 4':{m12:104990,m24:149990},'AirPods 5':{m12:28990,m24:39990},'AirPods 5 carga inalámbrica':{m12:34990,m24:54990},'AirPods Pro 3':{m12:49990,m24:76990},'iPhone 18 Pro':{m12:164990},'iPhone 18 Pro Max':{m12:164990},'Switch 2 + Mario Kart World':{m12:59990},'Switch 2 Neon Blue / Neon Red':{m12:59990},'Switch OLED':{m12:44990}};
+const GE_MODEL={'Apple Watch SE 40mm':{m12:39990,m24:52990},'Apple Watch SE 44mm':{m12:49990,m24:78990},'Apple Watch S11 42mm':{m12:59990,m24:86990},'Apple Watch S11 46mm':{m12:69990,m24:102990},'Apple Watch S12 42mm':{m12:59990,m24:86990},'Apple Watch S12 46mm':{m12:69990,m24:102990},'Apple Watch Ultra 4':{m12:104990,m24:149990},'AirPods 5':{m12:28990,m24:39990},'AirPods 5 carga inalámbrica':{m12:34990,m24:54990},'AirPods Pro 3':{m12:49990,m24:76990},'iPhone 15':{m12:84990,m24:124990},'iPhone 16':{m12:84990,m24:124990},'iPhone 17':{m12:84990,m24:124990},'iPhone 17 Pro':{m12:109990,m24:139990},'iPhone Air':{m12:109990,m24:139990},'iPhone 17 Pro Max':{m12:129990,m24:249990},'iPhone 18 Pro':{m12:129990,m24:249990},'iPhone 18 Pro Max':{m12:164990,m24:249990},'iPhone Duo':{m12:199990,m24:289990},'Switch 2 + Mario Kart World':{m12:59990},'Switch 2 Neon Blue / Neon Red':{m12:59990},'Switch OLED':{m12:44990}};
 /* Garantía extendida Apple Watch y AirPods (Excel Garantia_Apple_watch_y_Airpods, falabella.com 11/11/2026) */
 {const ap=CATS.find(c=>c.id==='airpods');if(ap){const i=ap.models.findIndex(m=>m.name==='AirPods 5');if(i>=0&&!ap.models.some(m=>m.name==='AirPods 5 carga inalámbrica'))ap.models.splice(i+1,0,{...ap.models[i],name:'AirPods 5 carga inalámbrica'})}}
 function geBase(cv){const P=bp();if(!P)return {v:0,src:'none'};const man=S.geMan[mkey()+'|'+cv];if(man)return {v:man,src:'man'};
@@ -1215,8 +1216,7 @@ const pieOk=()=>S.pie>0&&S.pie<S.price;
 /* Pie + 2 cuotas sin interés: 3 pagos iguales de un tercio; el total queda en precio contado. */
 function q2(A){const pie=Math.round(A/3);return {q:Math.round((A-pie)/2),ctc:A,n:2,si:true,pie}}
 const qf=(A,n,si)=>S.pie2?q2(A):cuota(A,n,si);
-const gcAmt=P=>S.gc>0&&S.gc<P?S.gc:0;
-function calc(){const P0=(planOn()&&window.plSel&&plSel()?plSel().ci:bp())+(typeof window.accTotal==="function"?accTotal():0),P=P0-gcAmt(P0),n=S.n,si=S.si;const base=qf(P,n,si);const out={nor:base};
+function calc(){const P=(planOn()&&window.plSel&&plSel()?plSel().ci:bp())+(typeof window.accTotal==="function"?accTotal():0),n=S.n,si=S.si;const base=qf(P,n,si);const out={nor:base};
   ['ge','p1','p2'].forEach(k=>{const pv=protVal(k);if(!pv||!pv.v){out[k]={pv};return}const c=qf(P+pv.v,n,si);out[k]={...c,pv,dq:c.q-base.q,dt:c.ctc-base.ctc}});return out}
 function qLine(c){return c.n===1?`${clp(c.q)}<small>al contado</small>`:`${clp(c.q)}<small>${c.n} cuotas${c.si?' sin interés':''} mensuales</small>`}
 function diffTxt(r){if(r.n===1)return `+${clp(r.dt)} al contado`;const d=Math.max(0,r.dq);return `+${clp(d)} al mes · ${clp(Math.ceil(d/30))} al día`}
@@ -1224,7 +1224,7 @@ const YR=c=>c===12?'1 año':'2 años';
 function evtTag(c){if(c.k==='ge'&&ge2On()&&S.cov===24){const pv=protVal('ge');if(pv&&pv.ge2)return `<span class="evt">2 años −20 % · normal ${clp(pv.orig)}</span>`}if(c.k!=='ge'||!evtOn()||S.cov!==12)return '';const pv=protVal('ge');return pv&&pv.evt?`<span class="evt">Evento −${pv.evt} % · normal ${clp(pv.orig)}</span>`:''}
 function renderCards(){
   const P=S.price,R=calc(),av=avail(),cov=S.cov,m=model(),n=S.n;
-  $('rSub').innerHTML=P?`${esc(mname())} · ${clp(P)}${S.gc>0?` · ${gcTxt()}`:''}${typeof window.accLabel==="function"?accLabel():''}${planOn()?` · plan: ${ciHtml()}`:''}${S.pie2?` · pie ${clp(R.nor?R.nor.pie:0)} + 2 cuotas sin interés (precio contado)`:` · ${n===1?'contado':n+' cuotas'+(S.si?' sin interés':'')}`} · protección de ${YR(cov)} (${cov} meses)`:'Escribe el precio del producto';
+  $('rSub').innerHTML=P?`${esc(mname())} · ${clp(P)}${typeof window.accLabel==="function"?accLabel():''}${planOn()?` · plan: ${ciHtml()}`:''}${S.pie2?` · pie ${clp(R.nor?R.nor.pie:0)} + 2 cuotas sin interés (precio contado)`:` · ${n===1?'contado':n+' cuotas'+(S.si?' sin interés':'')}`} · protección de ${YR(cov)} (${cov} meses)`:'Escribe el precio del producto';
   if($('planCI'))$('planCI').innerHTML=planOn()&&S.price?ciBox():'';
   const nq=S.pie2?'Pie y 2 cuotas de':(n===1?'Contado':`${n} cuotas de`);
   const cols=[
@@ -1327,7 +1327,7 @@ $('cmp').addEventListener('change',e=>{const t=e.target;if(!t.dataset.ge)return;
 $('cmp').addEventListener('input',e=>{const t=e.target;if(!t.dataset.ge)return;const v=dg(t.value);t.value=v?v.toLocaleString('es-CL'):''});
 
 /* vuelta al inicio tras 2 min sin uso (nuevo cliente) */
-function resetAll(){S.autoP=true;S.ptype='int';S.grp='tel';S.plan=false;S.ge2=true;S.gc=0;S.evt=false;S.pie2=false;S.capa='';S.cat='iphone';S.mi=0;S.n=12;S.cov=12;S.si=false;S.part=-1;S.geMan={};const o=$('ovHost');if(o)o.innerHTML='';loadPrice();renderAll()}
+function resetAll(){S.autoP=true;S.ptype='int';S.grp='tel';S.plan=false;S.ge2=true;S.evt=false;S.pie2=false;S.capa='';S.cat='iphone';S.mi=0;S.n=12;S.cov=12;S.si=false;S.part=-1;S.geMan={};const o=$('ovHost');if(o)o.innerHTML='';loadPrice();renderAll()}
 let idle;const bump=()=>{clearTimeout(idle);idle=setTimeout(()=>{if(!document.querySelector('.ov')){resetAll();window.scrollTo(0,0)}},120000)};
 ['pointerdown','keydown','scroll','touchstart'].forEach(ev=>addEventListener(ev,bump,{passive:true}));bump();
 
@@ -1446,10 +1446,6 @@ document.addEventListener('click',e=>{const t=e.target.closest('button');if(!t)r
 $('inPrice').addEventListener('input',trackQuote);
 matchMedia('(max-width:700px)').addEventListener?.('change',()=>renderMCards());
 
-function gcTxt(){const pc=(planOn()&&window.plSel&&plSel()?plSel().ci:bp())+(typeof window.accTotal==='function'?accTotal():0);return S.gc>=pc?'gift card o pie mayor que el precio: no se descuenta':'gift card o pie −'+clp(S.gc)+' · se financia '+clp(pc-S.gc)}
-function gcSet(raw){S.gc=+String(raw).replace(/\D/g,'')||0;const h=$('gcH');if(h){const t=S.gc?gcTxt():'Se descuenta del precio elegido (oferta, CMR o normal) antes de calcular las cuotas.';h.textContent=t.charAt(0).toUpperCase()+t.slice(1);h.classList.toggle('warn',/mayor/.test(t))}}
-$('inGc').addEventListener('input',e=>{gcSet(e.target.value);renderSide();renderCards();renderNeed();renderTable()});
-$('inGc').addEventListener('blur',e=>{e.target.value=S.gc?S.gc.toLocaleString('es-CL'):''});
 function pieHint(){const h=$('pieH');if(!h)return;h.textContent=S.pie&&S.price&&!pieOk()?'El pie debe ser menor que el precio.':(pieOk()?`El resto se paga en 2 cuotas sin interés. Total = precio contado.`:'Vacío: 3 pagos iguales (pie + 2 cuotas sin interés).')}
 $('inGe2').addEventListener('change',e=>{S.ge2=e.target.checked;renderAll()});
 $('inAP').addEventListener('change',e=>{S.autoP=e.target.checked;if(S.autoP)applyAuto(null);else{S.price=0;S.capa='';$('inPrice').value=''}renderSide();renderCards();renderNeed();renderTable()});

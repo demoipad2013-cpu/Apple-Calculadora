@@ -50,3 +50,8 @@ El panel de impacto (uso por tienda, día, semana, mes y 13 semanas) y el regist
 
 ## Actualización 27/11/2026
 - Precios de iPhone (vuelven los precios CMR), Watch y AirPods; planes y Exchange revisados sin cambios.
+
+## 28/11/2026
+- Se eliminó el campo "Gift card o pie" del calculador.
+- Garantía extendida iPhone: 1 año = valor de falabella.com por modelo; 2 años = 20 % exacto sobre el valor normal (ej. iPhone 16: $124.990 → $99.992).
+- Garantía extendida Mac por tramo de precio (falabella.com): hasta $999.999 → $144.990; $1.000.000–$1.499.999 → $174.990; $1.500.000–$1.999.999 → $216.990; $2.000.000–$2.499.999 → $262.490; desde $2.500.000 → $359.990. 2 años con 20 % exacto.
