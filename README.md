@@ -55,3 +55,8 @@ El panel de impacto (uso por tienda, día, semana, mes y 13 semanas) y el regist
 - Se eliminó el campo "Gift card o pie" del calculador.
 - Garantía extendida iPhone: 1 año = valor de falabella.com por modelo; 2 años = 20 % exacto sobre el valor normal (ej. iPhone 16: $124.990 → $99.992).
 - Garantía extendida Mac por tramo de precio (falabella.com): hasta $999.999 → $144.990; $1.000.000–$1.499.999 → $174.990; $1.500.000–$1.999.999 → $216.990; $2.000.000–$2.499.999 → $262.490; desde $2.500.000 → $359.990. 2 años con 20 % exacto.
+
+## 03/12/2026
+- Precios actualizados desde falabella.com: iPhone, Mac, iPad, Apple Watch, AirPods, planes (Claro, Entel, WOM) y Exchange.
+- Garantía extendida 1 y 2 años revisada producto por producto. iPhone 17: $109.990 / $139.990; iPhone 17 Pro: $129.990; Apple Watch SE 44 mm, S11 46 mm y S12 46 mm: $39.990–$59.990; se agregan S9, S10, Ultra 2 y Ultra 3.
+- Falabella ya no muestra el −20 % en la garantía de 2 años: el interruptor queda apagado por defecto (se puede activar si vuelve la promoción).

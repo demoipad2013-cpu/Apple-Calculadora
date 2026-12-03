@@ -1,11 +1,30 @@
 {
- "t": "2026-11-27",
- "fuente": "falabella.com/falabella-cl/page/pre-evaluacion-exchange (Reuse)",
+ "actualizado": "2026-12-03",
+ "columnas": [
+  "modelo",
+  "capacidad",
+  "monto"
+ ],
  "items": [
+  [
+   "iPhone SE (2022)",
+   "128GB",
+   159990
+  ],
+  [
+   "iPhone SE (2022)",
+   "256GB",
+   187490
+  ],
+  [
+   "iPhone SE (2022)",
+   "64GB",
+   135990
+  ],
   [
    "iPhone SE (2020)",
    "128GB",
-   73495
+   73500
   ],
   [
    "iPhone SE (2020)",
@@ -15,92 +34,117 @@
   [
    "iPhone SE (2020)",
    "64GB",
-   56693
+   56690
   ],
   [
-   "iPhone SE (2022)",
+   "iPhone 13 mini",
    "128GB",
-   167993
+   188990
   ],
   [
-   "iPhone SE (2022)",
+   "iPhone 13 mini",
    "256GB",
-   187493
+   214190
   ],
   [
-   "iPhone SE (2022)",
-   "64GB",
-   139993
-  ],
-  [
-   "iPhone 11",
-   "64GB",
-   113893
-  ],
-  [
-   "iPhone 11",
-   "128GB",
-   125393
-  ],
-  [
-   "iPhone 11",
-   "256GB",
-   135000
+   "iPhone 13 mini",
+   "512GB",
+   239390
   ],
   [
    "iPhone 11 Pro",
    "64GB",
-   153993
-  ],
-  [
-   "iPhone 11 Pro",
-   "128GB",
-   183750
+   153990
   ],
   [
    "iPhone 11 Pro",
    "256GB",
-   178493
+   178490
   ],
   [
    "iPhone 11 Pro",
    "512GB",
-   202993
+   202990
+  ],
+  [
+   "iPhone 14",
+   "128GB",
+   270590
+  ],
+  [
+   "iPhone 14",
+   "256GB",
+   321990
+  ],
+  [
+   "iPhone 14",
+   "512GB",
+   349990
   ],
   [
    "iPhone 11 Pro Max",
    "64GB",
-   188993
-  ],
-  [
-   "iPhone 11 Pro Max",
-   "128GB",
-   202500
+   188990
   ],
   [
    "iPhone 11 Pro Max",
    "256GB",
-   209993
+   209990
   ],
   [
    "iPhone 11 Pro Max",
    "512GB",
-   230993
+   230990
   ],
   [
-   "iPhone 12",
-   "64GB",
-   158393
-  ],
-  [
-   "iPhone 12",
+   "iPhone 12 Pro Max",
    "128GB",
-   184793
+   265990
   ],
   [
-   "iPhone 12",
+   "iPhone 12 Pro Max",
    "256GB",
-   209993
+   277190
+  ],
+  [
+   "iPhone 12 Pro Max",
+   "512GB",
+   328990
+  ],
+  [
+   "iPhone 14 Pro Max",
+   "128GB",
+   415790
+  ],
+  [
+   "iPhone 14 Pro Max",
+   "1TB",
+   559990
+  ],
+  [
+   "iPhone 14 Pro Max",
+   "256GB",
+   448790
+  ],
+  [
+   "iPhone 14 Pro Max",
+   "512GB",
+   524990
+  ],
+  [
+   "iPhone 15",
+   "128GB",
+   311990
+  ],
+  [
+   "iPhone 15",
+   "256GB",
+   419990
+  ],
+  [
+   "iPhone 15",
+   "512GB",
+   454990
   ],
   [
    "iPhone 12 mini",
@@ -115,282 +159,92 @@
   [
    "iPhone 12 mini",
    "64GB",
-   145193
+   145190
+  ],
+  [
+   "iPhone 16 Pro Max",
+   "256GB",
+   699990
+  ],
+  [
+   "iPhone 16 Pro Max",
+   "512GB",
+   811990
+  ],
+  [
+   "iPhone 16 Pro Max",
+   "1TB",
+   909990
+  ],
+  [
+   "iPhone 11",
+   "64GB",
+   113890
+  ],
+  [
+   "iPhone 11",
+   "128GB",
+   125390
+  ],
+  [
+   "iPhone 11",
+   "256GB",
+   135000
   ],
   [
    "iPhone 12 Pro",
    "128GB",
-   217793
+   217790
   ],
   [
    "iPhone 12 Pro",
    "256GB",
-   251993
+   251990
   ],
   [
    "iPhone 12 Pro",
    "512GB",
-   279993
-  ],
-  [
-   "iPhone 12 Pro Max",
-   "128GB",
-   265993
-  ],
-  [
-   "iPhone 12 Pro Max",
-   "256GB",
-   277193
-  ],
-  [
-   "iPhone 12 Pro Max",
-   "512GB",
-   328993
+   279990
   ],
   [
    "iPhone 13",
    "128GB",
-   207894
+   207890
   ],
   [
    "iPhone 13",
    "256GB",
-   239394
+   239390
   ],
   [
    "iPhone 13",
    "512GB",
-   283494
+   283490
   ],
   [
-   "iPhone 13 mini",
+   "iPhone 12",
+   "64GB",
+   158390
+  ],
+  [
+   "iPhone 12",
    "128GB",
-   188994
+   184790
   ],
   [
-   "iPhone 13 mini",
+   "iPhone 12",
    "256GB",
-   214194
-  ],
-  [
-   "iPhone 13 mini",
-   "512GB",
-   239394
-  ],
-  [
-   "iPhone 13 Pro",
-   "1TB",
-   377994
-  ],
-  [
-   "iPhone 13 Pro",
-   "128GB",
-   289794
-  ],
-  [
-   "iPhone 13 Pro",
-   "256GB",
-   291054
-  ],
-  [
-   "iPhone 13 Pro",
-   "512GB",
-   352794
-  ],
-  [
-   "iPhone 13 Pro Max",
-   "1TB",
-   428391
-  ],
-  [
-   "iPhone 13 Pro Max",
-   "128GB",
-   327594
-  ],
-  [
-   "iPhone 13 Pro Max",
-   "256GB",
-   365394
-  ],
-  [
-   "iPhone 13 Pro Max",
-   "512GB",
-   396894
-  ],
-  [
-   "iPhone 14",
-   "128GB",
-   270593
-  ],
-  [
-   "iPhone 14",
-   "256GB",
-   321993
-  ],
-  [
-   "iPhone 14",
-   "512GB",
-   349993
-  ],
-  [
-   "iPhone 14 Plus",
-   "128GB",
-   321993
-  ],
-  [
-   "iPhone 14 Plus",
-   "256GB",
-   349993
-  ],
-  [
-   "iPhone 14 Plus",
-   "512GB",
-   367493
-  ],
-  [
-   "iPhone 14 Pro",
-   "128GB",
-   369593
-  ],
-  [
-   "iPhone 14 Pro",
-   "1TB",
-   517993
-  ],
-  [
-   "iPhone 14 Pro",
-   "256GB",
-   433993
-  ],
-  [
-   "iPhone 14 Pro",
-   "512GB",
-   475993
-  ],
-  [
-   "iPhone 14 Pro Max",
-   "128GB",
-   415793
-  ],
-  [
-   "iPhone 14 Pro Max",
-   "1TB",
-   559993
-  ],
-  [
-   "iPhone 14 Pro Max",
-   "256GB",
-   448793
-  ],
-  [
-   "iPhone 14 Pro Max",
-   "512GB",
-   524993
-  ],
-  [
-   "iPhone 15",
-   "128GB",
-   311994
-  ],
-  [
-   "iPhone 15",
-   "256GB",
-   419993
-  ],
-  [
-   "iPhone 15",
-   "512GB",
-   454993
-  ],
-  [
-   "iPhone 15 Plus",
-   "128GB",
-   419993
-  ],
-  [
-   "iPhone 15 Plus",
-   "256GB",
-   454993
-  ],
-  [
-   "iPhone 15 Plus",
-   "512GB",
-   489993
-  ],
-  [
-   "iPhone 15 Pro",
-   "128GB",
-   489993
-  ],
-  [
-   "iPhone 15 Pro",
-   "1TB",
-   650993
-  ],
-  [
-   "iPhone 15 Pro",
-   "256GB",
-   494993
-  ],
-  [
-   "iPhone 15 Pro",
-   "512GB",
-   587265
-  ],
-  [
-   "iPhone 15 Pro Max",
-   "1TB",
-   699993
-  ],
-  [
-   "iPhone 15 Pro Max",
-   "256GB",
-   587993
-  ],
-  [
-   "iPhone 15 Pro Max",
-   "512GB",
-   629993
-  ],
-  [
-   "iPhone 16",
-   "128GB",
-   475993
-  ],
-  [
-   "iPhone 16",
-   "256GB",
-   494993
-  ],
-  [
-   "iPhone 16",
-   "512GB",
-   601993
-  ],
-  [
-   "iPhone 16 Plus",
-   "128GB",
-   538993
-  ],
-  [
-   "iPhone 16 Plus",
-   "256GB",
-   573993
-  ],
-  [
-   "iPhone 16 Plus",
-   "512GB",
-   608993
+   209990
   ],
   [
    "iPhone 16 Pro",
    "128GB",
-   580793
+   580790
   ],
   [
    "iPhone 16 Pro",
    "256GB",
-   626993
+   626990
   ],
   [
    "iPhone 16 Pro",
@@ -400,67 +254,12 @@
   [
    "iPhone 16 Pro",
    "1TB",
-   741993
-  ],
-  [
-   "iPhone 16 Pro Max",
-   "256GB",
-   699993
-  ],
-  [
-   "iPhone 16 Pro Max",
-   "512GB",
-   811993
-  ],
-  [
-   "iPhone 16 Pro Max",
-   "1TB",
-   909993
-  ],
-  [
-   "iPhone 16e",
-   "128GB",
-   328993
-  ],
-  [
-   "iPhone 16e",
-   "256GB",
-   356993
-  ],
-  [
-   "iPhone 16e",
-   "512GB",
-   384993
-  ],
-  [
-   "iPhone 17",
-   "256GB",
-   545994
-  ],
-  [
-   "iPhone 17",
-   "512GB",
-   577643
-  ],
-  [
-   "iPhone Air",
-   "256GB",
-   514010
-  ],
-  [
-   "iPhone Air",
-   "512GB",
-   664993
-  ],
-  [
-   "iPhone Air",
-   "1TB",
-   699993
+   741990
   ],
   [
    "iPhone 17 Pro",
    "256GB",
-   682494
+   682490
   ],
   [
    "iPhone 17 Pro",
@@ -470,27 +269,112 @@
   [
    "iPhone 17 Pro",
    "1TB",
-   1104994
+   1104990
   ],
   [
-   "iPhone 17 Pro Max",
+   "iPhone 18 Pro",
    "256GB",
-   844994
+   866240
   ],
   [
-   "iPhone 17 Pro Max",
+   "iPhone 18 Pro",
    "512GB",
-   903715
+   1018080
   ],
   [
-   "iPhone 17 Pro Max",
+   "iPhone 18 Pro",
    "1TB",
-   1234994
+   1402490
   ],
   [
-   "iPhone 17 Pro Max",
+   "iPhone 18 Pro",
    "2TB",
-   1364994
+   1542740
+  ],
+  [
+   "iPhone 18 Pro Max",
+   "256GB",
+   1072490
+  ],
+  [
+   "iPhone 18 Pro Max",
+   "512GB",
+   1147030
+  ],
+  [
+   "iPhone 18 Pro Max",
+   "1TB",
+   1567490
+  ],
+  [
+   "iPhone 18 Pro Max",
+   "2TB",
+   1732490
+  ],
+  [
+   "iPhone 16",
+   "128GB",
+   475990
+  ],
+  [
+   "iPhone 16",
+   "256GB",
+   494990
+  ],
+  [
+   "iPhone 16",
+   "512GB",
+   566310
+  ],
+  [
+   "iPhone 13 Pro Max",
+   "1TB",
+   428390
+  ],
+  [
+   "iPhone 13 Pro Max",
+   "128GB",
+   327590
+  ],
+  [
+   "iPhone 13 Pro Max",
+   "256GB",
+   365390
+  ],
+  [
+   "iPhone 13 Pro Max",
+   "512GB",
+   396890
+  ],
+  [
+   "iPhone 16 Plus",
+   "128GB",
+   538990
+  ],
+  [
+   "iPhone 16 Plus",
+   "256GB",
+   573990
+  ],
+  [
+   "iPhone 16 Plus",
+   "512GB",
+   608990
+  ],
+  [
+   "iPhone 14 Plus",
+   "128GB",
+   321990
+  ],
+  [
+   "iPhone 14 Plus",
+   "256GB",
+   349990
+  ],
+  [
+   "iPhone 14 Plus",
+   "512GB",
+   367490
   ],
   [
    "iPhone 17e",
@@ -501,6 +385,156 @@
    "iPhone 17e",
    "512GB",
    418950
+  ],
+  [
+   "iPhone 15 Pro Max",
+   "1TB",
+   699990
+  ],
+  [
+   "iPhone 15 Pro Max",
+   "256GB",
+   587990
+  ],
+  [
+   "iPhone 15 Pro Max",
+   "512GB",
+   629990
+  ],
+  [
+   "iPhone 14 Pro",
+   "128GB",
+   369590
+  ],
+  [
+   "iPhone 14 Pro",
+   "1TB",
+   517990
+  ],
+  [
+   "iPhone 14 Pro",
+   "256GB",
+   433990
+  ],
+  [
+   "iPhone 14 Pro",
+   "512GB",
+   475990
+  ],
+  [
+   "iPhone 15 Pro",
+   "128GB",
+   489990
+  ],
+  [
+   "iPhone 15 Pro",
+   "1TB",
+   650990
+  ],
+  [
+   "iPhone 15 Pro",
+   "256GB",
+   494990
+  ],
+  [
+   "iPhone 15 Pro",
+   "512GB",
+   587270
+  ],
+  [
+   "iPhone 17",
+   "256GB",
+   545990
+  ],
+  [
+   "iPhone 17",
+   "512GB",
+   577640
+  ],
+  [
+   "iPhone 13 Pro",
+   "1TB",
+   377990
+  ],
+  [
+   "iPhone 13 Pro",
+   "128GB",
+   289790
+  ],
+  [
+   "iPhone 13 Pro",
+   "256GB",
+   291050
+  ],
+  [
+   "iPhone 13 Pro",
+   "512GB",
+   352790
+  ],
+  [
+   "iPhone 16e",
+   "128GB",
+   166350
+  ],
+  [
+   "iPhone 16e",
+   "256GB",
+   287820
+  ],
+  [
+   "iPhone 16e",
+   "512GB",
+   384990
+  ],
+  [
+   "iPhone 17 Pro Max",
+   "256GB",
+   844990
+  ],
+  [
+   "iPhone 17 Pro Max",
+   "512GB",
+   903720
+  ],
+  [
+   "iPhone 17 Pro Max",
+   "1TB",
+   1234990
+  ],
+  [
+   "iPhone 17 Pro Max",
+   "2TB",
+   1364990
+  ],
+  [
+   "iPhone 15 Plus",
+   "128GB",
+   419990
+  ],
+  [
+   "iPhone 15 Plus",
+   "256GB",
+   454990
+  ],
+  [
+   "iPhone 15 Plus",
+   "512GB",
+   489990
+  ],
+  [
+   "iPhone Air",
+   "256GB",
+   514010
+  ],
+  [
+   "iPhone Air",
+   "512GB",
+   664990
+  ],
+  [
+   "iPhone Air",
+   "1TB",
+   699990
   ]
  ]
 }
