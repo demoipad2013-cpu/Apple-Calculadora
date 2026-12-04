@@ -60,3 +60,9 @@ El panel de impacto (uso por tienda, día, semana, mes y 13 semanas) y el regist
 - Precios actualizados desde falabella.com: iPhone, Mac, iPad, Apple Watch, AirPods, planes (Claro, Entel, WOM) y Exchange.
 - Garantía extendida 1 y 2 años revisada producto por producto. iPhone 17: $109.990 / $139.990; iPhone 17 Pro: $129.990; Apple Watch SE 44 mm, S11 46 mm y S12 46 mm: $39.990–$59.990; se agregan S9, S10, Ultra 2 y Ultra 3.
 - Falabella ya no muestra el −20 % en la garantía de 2 años: el interruptor queda apagado por defecto (se puede activar si vuelve la promoción).
+
+## 04/12/2026
+- Precios actualizados desde falabella.com (iPhone, Mac, iPad, Apple Watch) y Exchange revisado (sin cambios).
+- Nuevos: MacBook Air 13" 24GB · 1TB y MacBook Air 15" (512GB y 1TB).
+- Promociones de garantía vigentes: iPhone 15, 16, 17, Air y 18 Pro Max con 2 años al precio de 1 (activo por defecto); Mac e iPad con −20 % en 1 año (activo por defecto).
+- Mac: con precio oferta o normal se usa la garantía publicada para cada producto; con precio CMR o manual rige el tramo por precio.
