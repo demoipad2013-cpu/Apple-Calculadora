@@ -339,15 +339,14 @@ textarea.inp{min-height:150px;font-size:13px;font-family:ui-monospace,Menlo,mono
 :root[data-theme="dark"] .pl70{color:#30d158}:root[data-theme="dark"] .plci{color:#ff453a}
 .evt{display:inline-block;margin-top:4px;font-size:12px;font-weight:600;color:var(--ge-ink);background:var(--ge);border-radius:980px;padding:2px 9px;align-self:flex-start}
 .promo{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.x2{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 4px;border-radius:980px;border:1.5px solid #ff2d55;background:rgba(255,45,85,.12);color:#ff2d55;font:inherit;font-weight:800;cursor:pointer;line-height:1.2;text-align:left}
-.x2 b{background:#ff2d55;color:#fff;border-radius:980px;padding:3px 10px;font-size:16px;letter-spacing:.02em;box-shadow:0 0 6px #ff2d55,0 0 16px rgba(255,45,85,.7);animation:neon 1.8s ease-in-out infinite}
-.x2 span{font-size:13px;text-shadow:0 0 8px rgba(255,45,85,.55)}
-.x2[aria-pressed="true"]{background:rgba(255,45,85,.2)}
-@keyframes neon{0%,100%{box-shadow:0 0 6px #ff2d55,0 0 16px rgba(255,45,85,.6)}50%{box-shadow:0 0 12px #ff2d55,0 0 30px rgba(255,45,85,.95)}}
+:root{--x2:#b86e00;--x2-soft:rgba(255,159,10,.14)}:root[data-theme="dark"]{--x2:#ffd60a;--x2-soft:rgba(255,214,10,.12)}
+.x2{display:inline-flex;align-items:center;gap:8px;padding:4px 12px 4px 4px;border-radius:980px;border:1.5px solid var(--x2);background:var(--x2-soft);color:var(--x2);font:inherit;font-weight:700;cursor:pointer;line-height:1.2;text-align:left}
+.x2 b{background:var(--x2);color:#1c1c1e;border-radius:980px;padding:3px 10px;font-size:16px;font-weight:800;letter-spacing:.02em}
+.x2 span{font-size:13px}
+.x2[aria-pressed="true"]{background:var(--x2);color:#1c1c1e}.x2[aria-pressed="true"] b{background:#1c1c1e;color:var(--x2)}
 .evtbtn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:980px;border:1.5px solid var(--ge);background:transparent;color:var(--ge);font:inherit;font-size:13px;font-weight:700;cursor:pointer;line-height:1.2;text-align:left}
 .evtbtn[aria-pressed="true"]{background:var(--ge);color:var(--ge-ink)}
 .x2:focus-visible,.evtbtn:focus-visible{outline:2px solid currentColor;outline-offset:2px}
-@media (prefers-reduced-motion:reduce){.x2 b{animation:none}}
 .rec100,.rec70{display:inline-block;align-self:flex-start;font-size:12px;font-weight:700;border-radius:980px;padding:2px 9px;margin-bottom:4px}
 .rec100{background:var(--ge);color:var(--ge-ink)} .rec70{background:var(--seg-soft);color:var(--seg)}
 .inv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:12px}
@@ -1238,7 +1237,7 @@ const YR=c=>c===12?'1 año':'2 años';
 function evtTag(c){if(c.k==='ge'&&ge2On()&&S.cov===24){const pv=protVal('ge');if(pv&&pv.ge2)return `<span class="evt">2 años al precio de 1 · normal ${clp(pv.orig)}</span>`}if(c.k!=='ge'||!evtOn()||S.cov!==12)return '';const pv=protVal('ge');return pv&&pv.evt?`<span class="evt">Evento −${pv.evt} % · normal ${clp(pv.orig)}</span>`:''}
 /* promociones de garantía dentro del recomendado: iPhone 2x1 (2º año gratis) · Mac e iPad −20 % en 1 año */
 function promoBtns(){if(planOn()||!S.price)return '';const m=model();let h='';
-  if(S.grp==='tel'&&S.ge2&&m&&GE2_OK.includes(m.name)){const one=geBase(12),two=geBase(24);h+=`<button type="button" class="x2" data-x2 aria-pressed="${S.cov===24}" title="Ver garantía de 2 años"><b>2x1</b><span>2º año gratis${two.v&&one.v&&one.v<two.v?' · ahorras '+clp(two.v-one.v):''}</span></button>`}
+  if(S.grp==='tel'&&S.ge2&&m&&GE2_OK.includes(m.name)){h+=`<button type="button" class="x2" data-x2 aria-pressed="${S.cov===24}" title="Ver garantía de 2 años"><b>2x1</b><span>2 años de garantía extendida al precio de 1 año</span></button>`}
   if(EVT_CATS.includes(S.cat)){const on=S.evt&&S.cov===12;h+=`<button type="button" class="evtbtn" data-evtbtn aria-pressed="${on}">${on?'✓ −'+evtPct()+' % aplicado en garantía 1 año':'Aplicar −'+evtPct()+' % en garantía 1 año'}</button>`}
   return h?`<div class="promo">${h}</div>`:''}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-x2],[data-evtbtn]');if(!t)return;
