@@ -8,6 +8,8 @@ Calculadora de cuotas para vendedores Apple: garantía extendida, Seguro Connect
 ## Cambios
 
 ### 07/12/2026
+- Recomendado: insignia 2x1 en rojo neón (2º año gratis) para iPhone 15, 16, 17, Air y 18 Pro Max; botón para aplicar o quitar el −20 % de la garantía de 1 año en Mac e iPad.
+- Precios de iPhone actualizados: 18 Pro Max, 18 Pro, 17 y Duo (con su precio CMR). Garantía iPhone 17: $109.990 (1 año) y 2 años al precio de 1.
 - Precios de Mac, iPad y Apple Watch actualizados desde falabella.com; Exchange revisado (sin cambios).
 - Garantía: MacBook Air 13" 512GB vuelve a $174.990 (1 año); Apple Watch SE 44 mm $49.990 / $78.990; Apple Watch S12 46 mm $69.990 / $102.990.
 
