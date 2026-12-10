@@ -7,6 +7,14 @@ Calculadora de cuotas para vendedores Apple: garantía extendida, Seguro Connect
 
 ## Cambios
 
+### 10/12/2026
+- Precios, planes y Exchange con fecha 10/12/2026 (falabella.com).
+- Mac: MacBook Air 13" 512GB $1.599.990 y 1TB $1.969.990 (con precio normal).
+- iPad: Air 11" M4 128GB $929.990 y 256GB $1.059.990 con CMR; Air 13" M4 128GB $1.199.990.
+- Apple Watch: Ultra 2 a $849.990; nueva opción S11 46 mm Titanio GPS + Cellular ($579.990).
+- Planes: se suma Movistar (iPhone 17 256GB y 18 Pro Max 256GB); cambian cuotas iniciales de iPhone 17, 18 Pro Max y 18 Pro; iPhone 15 y 16 ya no tienen planes publicados.
+- Exchange revisado: sin cambios.
+
 ### 07/12/2026
 - Recomendado: insignia 2x1 en dorado («2 años de garantía extendida al precio de 1 año») para iPhone 15, 16, 17, Air y 18 Pro Max; botón para aplicar o quitar el −20 % de la garantía de 1 año en Mac e iPad.
 - Precios de iPhone actualizados: 18 Pro Max, 18 Pro, 17 y Duo (con su precio CMR). Garantía iPhone 17: $109.990 (1 año) y 2 años al precio de 1.

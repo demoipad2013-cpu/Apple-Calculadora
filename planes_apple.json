@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-10",
  "columnas": [
   "modelo",
   "capacidad",
@@ -16,7 +16,7 @@
    "WOM",
    "Plan Retail 500 GB",
    24990,
-   1349990,
+   1319990,
    18
   ],
   [
@@ -25,7 +25,7 @@
    "CLARO",
    "Plan Claro Max XL Libre",
    24990,
-   1329990,
+   1299990,
    18
   ],
   [
@@ -34,7 +34,7 @@
    "CLARO",
    "Plan Claro Max Libre Pro",
    29990,
-   1289990,
+   1259990,
    18
   ],
   [
@@ -43,7 +43,7 @@
    "ENTEL",
    "Plan Entel $24.990",
    24990,
-   1339990,
+   1309990,
    18
   ],
   [
@@ -52,7 +52,16 @@
    "ENTEL",
    "Plan Entel $29.990",
    29990,
-   1289990,
+   1259990,
+   18
+  ],
+  [
+   "iPhone 18 Pro Max",
+   "256GB",
+   "MOVISTAR",
+   "Plan Mandato 5G Libre Pro",
+   23990,
+   1319990,
    18
   ],
   [
@@ -187,7 +196,7 @@
    "WOM",
    "Plan Retail 500 GB",
    24990,
-   1479990,
+   1459990,
    18
   ],
   [
@@ -196,7 +205,7 @@
    "CLARO",
    "Plan Claro Max XL Libre",
    24990,
-   1439990,
+   1419990,
    18
   ],
   [
@@ -205,7 +214,7 @@
    "ENTEL",
    "Plan Entel $24.990",
    24990,
-   1429990,
+   1409990,
    18
   ],
   [
@@ -403,7 +412,7 @@
    "WOM",
    "Plan Retail 500 GB",
    24990,
-   749990,
+   729990,
    18
   ],
   [
@@ -412,7 +421,7 @@
    "CLARO",
    "Plan Claro Max XL Libre",
    24990,
-   749990,
+   729990,
    18
   ],
   [
@@ -421,7 +430,16 @@
    "ENTEL",
    "Plan Entel $24.990",
    24990,
-   749990,
+   729990,
+   18
+  ],
+  [
+   "iPhone 17",
+   "256GB",
+   "MOVISTAR",
+   "Plan Mandato 5G Libre Pro",
+   23990,
+   699990,
    18
   ],
   [
@@ -449,60 +467,6 @@
    "Plan Entel $24.990",
    24990,
    1019990,
-   18
-  ],
-  [
-   "iPhone 16",
-   "128GB",
-   "WOM",
-   "Plan Retail 500 GB",
-   24990,
-   599990,
-   18
-  ],
-  [
-   "iPhone 16",
-   "128GB",
-   "CLARO",
-   "Plan Claro Max XL Libre",
-   24990,
-   619990,
-   18
-  ],
-  [
-   "iPhone 16",
-   "128GB",
-   "ENTEL",
-   "Plan Entel $24.990",
-   24990,
-   644990,
-   18
-  ],
-  [
-   "iPhone 15",
-   "128GB",
-   "WOM",
-   "Plan Retail 500 GB",
-   24990,
-   529990,
-   18
-  ],
-  [
-   "iPhone 15",
-   "128GB",
-   "CLARO",
-   "Plan Claro Max XL Libre",
-   24990,
-   479990,
-   18
-  ],
-  [
-   "iPhone 15",
-   "128GB",
-   "ENTEL",
-   "Plan Entel $29.990",
-   29990,
-   499990,
    18
   ]
  ]
