@@ -7,6 +7,14 @@ Calculadora de cuotas para vendedores Apple: garantía extendida, Seguro Connect
 
 ## Cambios
 
+### 23/12/2026
+- Precios, planes y Exchange con fecha 23/12/2026 (falabella.com).
+- iPhone: 18 Pro Max 256GB CMR $1.579.990; 18 Pro 256GB $1.479.990 (CMR $1.459.990); CMR en 17 Pro 512GB ($1.499.990) y 17 Pro Max 512GB ($1.599.990); vuelve el iPhone 17e a $819.990 con garantía 2x1.
+- Planes: iPhone 17e con planes (Claro, Entel, WOM); nuevo plan Movistar Mandato 5G Libre Ultra ($27.990) en 18 Pro y 18 Pro Max; bajan las cuotas iniciales de 17, 17 Pro, 17 Pro Max, 18 Pro 512GB y 18 Pro Max 512GB.
+- Mac: aviso «Precio exclusivo internet» junto al precio.
+- iPad Air 11" M4 128GB: precio normal $999.990. AirPods 5: $149.990 (normal $159.990).
+- Exchange revisado: sin cambios.
+
 ### 10/12/2026
 - Precios, planes y Exchange con fecha 10/12/2026 (falabella.com).
 - Mac: MacBook Air 13" 512GB $1.599.990 y 1TB $1.969.990 (con precio normal).
