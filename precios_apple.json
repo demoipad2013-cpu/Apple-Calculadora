@@ -1,13 +1,5 @@
 {
- "actualizado": "2026-12-23",
- "fuente": "falabella.com",
- "columnas": [
-  "modelo",
-  "opcion",
-  "oferta",
-  "cmr",
-  "normal"
- ],
+ "fecha": "2026-12-28",
  "items": [
   [
    "iPhone Duo",
@@ -495,9 +487,9 @@
   [
    "AirPods 5",
    "",
-   149990,
+   159990,
    0,
-   159990
+   0
   ],
   [
    "AirPods 5 carga inalámbrica",
@@ -509,9 +501,9 @@
   [
    "AirPods Pro 3",
    "",
-   229990,
+   329990,
    0,
-   329990
+   0
   ],
   [
    "AirPods Max",

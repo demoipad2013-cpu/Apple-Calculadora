@@ -7,6 +7,13 @@ Calculadora de cuotas para vendedores Apple: garantía extendida, Seguro Connect
 
 ## Cambios
 
+### 28/12/2026
+- Precios revisados en falabella.com: iPhone, planes (Claro, Entel, WOM, Movistar), iPad, Mac, AirPods y Exchange.
+- AirPods 5 ($159.990) y AirPods Pro 3 ($329.990) vuelven a precio normal; garantía AirPods Pro 3: $64.990 (1 año) / $94.990 (2 años).
+- Garantía extendida a precio normal: terminó el 2x1 en telefonía y el −20 % en computación. Ambas promociones quedan apagadas por defecto (se pueden activar en Ajustes si vuelven).
+- Garantía 1 año iPhone Air: $129.990.
+- Mac mantiene el aviso "Precio exclusivo internet".
+
 ### 23/12/2026
 - Precios, planes y Exchange con fecha 23/12/2026 (falabella.com).
 - iPhone: 18 Pro Max 256GB CMR $1.579.990; 18 Pro 256GB $1.479.990 (CMR $1.459.990); CMR en 17 Pro 512GB ($1.499.990) y 17 Pro Max 512GB ($1.599.990); vuelve el iPhone 17e a $819.990 con garantía 2x1.
