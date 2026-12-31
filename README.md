@@ -7,6 +7,13 @@ Calculadora de cuotas para vendedores Apple: garantía extendida, Seguro Connect
 
 ## Cambios
 
+### 31/12/2026
+- iPhone: falabella.com ya no muestra precio CMR en iPhone (queda solo internet/normal). iPhone 17 256GB $1.049.990; 17 Pro 512GB $1.519.990; 17 Pro Max 512GB $1.629.990.
+- Planes: nuevas cuotas iniciales en iPhone 17, 17 Pro, 17 Pro Max y 18 Pro (Claro, Entel, WOM y Movistar).
+- Mac: MacBook Air 13" 24GB·1TB $2.199.990. Se mantiene "Precio exclusivo internet".
+- AirPods: 5 con carga inalámbrica $169.990, Pro 3 $289.990, Max 2 $589.990; garantía normal Pro 3 $49.990 / $76.990.
+- Garantía extendida a precio normal (sin 2x1 ni −20 %, apagados por defecto). Exchange sin cambios.
+
 ### 28/12/2026
 - Precios revisados en falabella.com: iPhone, planes (Claro, Entel, WOM, Movistar), iPad, Mac, AirPods y Exchange.
 - AirPods 5 ($159.990) y AirPods Pro 3 ($329.990) vuelven a precio normal; garantía AirPods Pro 3: $64.990 (1 año) / $94.990 (2 años).
